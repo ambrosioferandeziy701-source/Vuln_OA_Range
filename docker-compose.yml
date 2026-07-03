@@ -24,7 +24,7 @@ services:
     container_name: vuln_oa_db
     environment:
       # 设置数据库的 root 密码和默认创建的数据库名
-      MYSQL_ROOT_PASSWORD: root
+      MYSQL_ROOT_PASSWORD: root123456
       MYSQL_DATABASE: vuln_oa
     ports:
       # 映射到宿主机 33066 端口，避免与你本地小皮的 MySQL(3306) 冲突
