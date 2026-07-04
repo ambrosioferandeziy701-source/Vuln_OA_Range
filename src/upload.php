@@ -77,8 +77,13 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_FILES['file'])) {
 <div class="sidebar">
     <div class="sidebar-header"><h3><span>♻️</span> 绿源环境</h3></div>
     <div class="sidebar-menu">
-        <a href="dashboard.php">📊 仪表盘总览</a>
-        <a href="upload.php" class="active">📁 资质备案上传</a>
+        <a href="dashboard.php" <?php if(basename($_SERVER['PHP_SELF'])=='dashboard.php') echo 'class="active"'; ?>>📊 仪表盘总览</a>
+        <a href="upload.php" <?php if(basename($_SERVER['PHP_SELF'])=='upload.php') echo 'class="active"'; ?>>📁 资质备案上传</a>
+        <a href="diagnostic.php" <?php if(basename($_SERVER['PHP_SELF'])=='diagnostic.php') echo 'class="active"'; ?>>🛜 网络连通性诊断</a>
+        <a href="download.php" <?php if(basename($_SERVER['PHP_SELF'])=='download.php') echo 'class="active"'; ?>>📥 历史报告下载</a>
+        <a href="profile.php" <?php if(basename($_SERVER['PHP_SELF'])=='profile.php') echo 'class="active"'; ?>>👤 薪资与档案</a>
+        <a href="change_password.php" <?php if(basename($_SERVER['PHP_SELF'])=='change_password.php') echo 'class="active"'; ?>>🔒 账户密码修改</a>
+        <a href="api_proxy.php" <?php if(basename($_SERVER['PHP_SELF'])=='api_proxy.php') echo 'class="active"'; ?>>🔌 外部数据订阅</a>
         <a href="logout.php" style="margin-top: 50px; color: #ff6b81;">🚪 安全退出</a>
     </div>
 </div>
